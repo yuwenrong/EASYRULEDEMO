@@ -1,0 +1,7 @@
+---
+name: "Adult Rule"
+description: "Check if user is adult"
+condition: "user.age >= 18"
+actions:
+  - "user.setLevel('Adult')"
+  - "System.out.println('Set ' + user.getName() + ' to Adult level')"

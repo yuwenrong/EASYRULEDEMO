@@ -1,0 +1,26 @@
+rule "Adult Rule" {
+    description = "Check if user is adult"
+    condition = user.age >= 18
+    actions = [
+        user.setLevel('Adult'),
+        System.out.println('Set ' + user.getName() + ' to Adult level')
+    ]
+}
+
+rule "High Score Rule" {
+    description = "Check if user has high score"
+    condition = user.score >= 90
+    actions = [
+        user.setLevel('VIP'),
+        System.out.println('Set ' + user.getName() + ' to VIP level')
+    ]
+}
+
+rule "Active Rule" {
+    description = "Check if user is active"
+    condition = user.active == true
+    actions = [
+        user.setLevel('Active'),
+        System.out.println('Set ' + user.getName() + ' to Active level')
+    ]
+}
